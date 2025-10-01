@@ -26,3 +26,4 @@ A simple, beautiful web app to search for Github user profiles and display their
 
 ---
 Feel free to modify and use for your own projects!
+<img width="1329" height="882" alt="image" src="https://github.com/user-attachments/assets/b48dafe5-4d4b-4223-9eec-4b8b03a6c664" />
